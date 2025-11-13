@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Main (003-Method)",
+      "request": "launch",
+      "mainClass": "com.tutorial.Main",
+      "cwd": "${workspaceFolder}/src"
+    }
+  ]
+}

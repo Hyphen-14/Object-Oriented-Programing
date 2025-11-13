@@ -1,0 +1,22 @@
+{
+  "folders": [
+    { "path": "000-Latihan" },
+    { "path": "001-Object&Class" },
+    { "path": "002-Constructor" },
+    { "path": "003-Method" },
+    { "path": "004-Encapsulation" },
+    { "path": "005-Inheritance" },
+    { "path": "006-Polymorphism" },
+    { "path": "007-Abstraction" },
+    { "path": "008-Scanner" } 
+  ],
+  "settings": {
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.fontSize": 16,
+    "window.zoomLevel": 0,
+    "java.configuration.updateBuildConfiguration" : "automatic",
+    "java.debug.settings.console": "integratedTerminal",
+    "java.project.outputPath": "bin"
+
+  }
+}
